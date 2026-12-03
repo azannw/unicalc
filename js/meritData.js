@@ -1,5 +1,5 @@
 // =====================================================
-// UniCalc — Merit Data (2025/2024/2023)
+// UniCalc — Merit Data (2026/2025/2024/2023)
 // Updated with verified data from UniversityCutoffs.json
 // =====================================================
 
@@ -7,135 +7,135 @@ const meritData = [
   {
     id: "fast",
     name: "FAST National University",
-    year: 2025,
+    year: 2026,
     hasTestTypes: true,
     campuses: [
       {
         campus: "Islamabad",
         programs: [
-          { name: "BS Computer Science", merit: 73, testType: "NU", history: [73, 75] },
-          { name: "BS Computer Science", merit: 90, testType: "NTS", history: [90, 88] },
-          { name: "BS Computer Science", merit: 85.13, testType: "SAT", history: [85.13] },
-          { name: "BS Software Engineering", merit: 71.75, testType: "NU", history: [71.75, 73] },
-          { name: "BS Software Engineering", merit: 90, testType: "NTS", history: [90, 86] },
-          { name: "BS Artificial Intelligence", merit: 73, testType: "NU", history: [73, 74] },
-          { name: "BS Artificial Intelligence", merit: 90, testType: "NTS", history: [90, 86] },
-          { name: "BS Artificial Intelligence", merit: 85.02, testType: "SAT", history: [85.02] },
-          { name: "BS Data Science", merit: 71.5, testType: "NU", history: [71.5, 71.5] },
-          { name: "BS Data Science", merit: 90, testType: "NTS", history: [90, 86] },
-          { name: "BS Cyber Security", merit: 70.75, testType: "NU", history: [70.75, 71] },
-          { name: "BS Cyber Security", merit: 90, testType: "NTS", history: [90, 86] },
-          { name: "BS Electrical Engineering", merit: 67.25, testType: "NU", history: [67.25, 65] },
-          { name: "BS Electrical Engineering", merit: 75, testType: "NTS", history: [75, 82] },
-          { name: "BS Computer Engineering", merit: 73.5, testType: "NU", history: [73.5, 78] },
-          { name: "BS Computer Engineering", merit: 85, testType: "NTS", history: [85, 87] },
-          { name: "BS Computer Engineering", merit: 82, testType: "SAT", history: [82] },
-          { name: "BS Business Analytics", merit: 83.06, testType: "SAT", history: [83.06] }
+          { name: "BS Computer Science", merit: 74.5, testType: "NU", history: [74.5, 73, 75] },
+          { name: "BS Computer Science", merit: 90, testType: "NTS", history: ["-", 90, 88] },
+          { name: "BS Computer Science", merit: 85.13, testType: "SAT", history: ["-", 85.13] },
+          { name: "BS Software Engineering", merit: 73, testType: "NU", history: [73, 71.75, 73] },
+          { name: "BS Software Engineering", merit: 90, testType: "NTS", history: ["-", 90, 86] },
+          { name: "BS Artificial Intelligence", merit: 75.25, testType: "NU", history: [75.25, 73, 74] },
+          { name: "BS Artificial Intelligence", merit: 90, testType: "NTS", history: ["-", 90, 86] },
+          { name: "BS Artificial Intelligence", merit: 85.02, testType: "SAT", history: ["-", 85.02] },
+          { name: "BS Data Science", merit: 73.5, testType: "NU", history: [73.5, 71.5, 71.5] },
+          { name: "BS Data Science", merit: 90, testType: "NTS", history: ["-", 90, 86] },
+          { name: "BS Cyber Security", merit: 73.25, testType: "NU", history: [73.25, 70.75, 71] },
+          { name: "BS Cyber Security", merit: 90, testType: "NTS", history: ["-", 90, 86] },
+          { name: "BS Electrical Engineering", merit: 76.75, testType: "NU", history: [76.75, 67.25, 65] },
+          { name: "BS Electrical Engineering", merit: 75, testType: "NTS", history: ["-", 75, 82] },
+          { name: "BS Computer Engineering", merit: 78.25, testType: "NU", history: [78.25, 73.5, 78] },
+          { name: "BS Computer Engineering", merit: 85, testType: "NTS", history: ["-", 85, 87] },
+          { name: "BS Computer Engineering", merit: 82, testType: "SAT", history: ["-", 82] },
+          { name: "BS Business Analytics", merit: 83.06, testType: "SAT", history: ["-", 83.06] }
         ]
       },
       {
         campus: "Lahore",
         programs: [
-          { name: "BS Computer Science", merit: 76, testType: "NU", history: [76, 76] },
-          { name: "BS Computer Science", merit: 90, testType: "NTS", history: [90, 88] },
-          { name: "BS Computer Science", merit: 85, testType: "SAT", history: [85] },
-          { name: "BS Software Engineering", merit: 74, testType: "NU", history: [74, 76] },
-          { name: "BS Software Engineering", merit: 90, testType: "NTS", history: [90, 87] },
-          { name: "BS Software Engineering", merit: 85, testType: "SAT", history: [85] },
-          { name: "BS Artificial Intelligence", merit: 76, testType: "NU", history: [76] },
-          { name: "BS Artificial Intelligence", merit: 90, testType: "NTS", history: [90] },
-          { name: "BS Artificial Intelligence", merit: 87, testType: "SAT", history: [87] },
-          { name: "BS Data Science", merit: 73.75, testType: "NU", history: [73.75, 74] },
-          { name: "BS Data Science", merit: 88, testType: "NTS", history: [88, 86] },
-          { name: "BS Data Science", merit: 85, testType: "SAT", history: [85] },
-          { name: "BS Cyber Security", merit: 73.5, testType: "NU", history: [73.5] },
-          { name: "BS Cyber Security", merit: 90, testType: "NTS", history: [90] },
-          { name: "BS Cyber Security", merit: 85, testType: "SAT", history: [85] },
-          { name: "BS Electrical Engineering", merit: 66, testType: "NU", history: [66, 68] },
-          { name: "BS Electrical Engineering", merit: 75, testType: "NTS", history: [75, 84] },
-          { name: "BS Electrical Engineering", merit: 75, testType: "SAT", history: [75] },
-          { name: "BS Civil Engineering", merit: 54, testType: "NU", history: [54] },
-          { name: "BS Civil Engineering", merit: 65, testType: "NTS", history: [65] },
-          { name: "BS Civil Engineering", merit: 70, testType: "SAT", history: [70] },
-          { name: "BBA", merit: 49.67, testType: "NU", history: [49.67] },
-          { name: "BBA", merit: 70, testType: "NTS", history: [70] },
-          { name: "BBA", merit: 70, testType: "SAT", history: [70] },
-          { name: "BS Accounting and Finance", merit: 46.92, testType: "NU", history: [46.92] },
-          { name: "BS Accounting and Finance", merit: 70, testType: "NTS", history: [70] },
-          { name: "BS Accounting and Finance", merit: 70, testType: "SAT", history: [70] },
-          { name: "BS Business Analytics", merit: 61.13, testType: "NU", history: [61.13] },
-          { name: "BS Business Analytics", merit: 75, testType: "NTS", history: [75] },
-          { name: "BS Business Analytics", merit: 70, testType: "SAT", history: [70] },
-          { name: "BS Financial Technologies", merit: 62.57, testType: "NU", history: [62.57] },
-          { name: "BS Financial Technologies", merit: 75, testType: "NTS", history: [75] },
-          { name: "BS Financial Technologies", merit: 70, testType: "SAT", history: [70] }
+          { name: "BS Computer Science", merit: 75.25, testType: "NU", history: [75.25, 76, 76] },
+          { name: "BS Computer Science", merit: 90, testType: "NTS", history: ["-", 90, 88] },
+          { name: "BS Computer Science", merit: 85, testType: "SAT", history: ["-", 85] },
+          { name: "BS Software Engineering", merit: 75.25, testType: "NU", history: [75.25, 74, 76] },
+          { name: "BS Software Engineering", merit: 90, testType: "NTS", history: ["-", 90, 87] },
+          { name: "BS Software Engineering", merit: 85, testType: "SAT", history: ["-", 85] },
+          { name: "BS Artificial Intelligence", merit: 77.75, testType: "NU", history: [77.75, 76] },
+          { name: "BS Artificial Intelligence", merit: 90, testType: "NTS", history: ["-", 90] },
+          { name: "BS Artificial Intelligence", merit: 87, testType: "SAT", history: ["-", 87] },
+          { name: "BS Data Science", merit: 75.25, testType: "NU", history: [75.25, 73.75, 74] },
+          { name: "BS Data Science", merit: 88, testType: "NTS", history: ["-", 88, 86] },
+          { name: "BS Data Science", merit: 85, testType: "SAT", history: ["-", 85] },
+          { name: "BS Cyber Security", merit: 75.05, testType: "NU", history: [75.05, 73.5] },
+          { name: "BS Cyber Security", merit: 90, testType: "NTS", history: ["-", 90] },
+          { name: "BS Cyber Security", merit: 85, testType: "SAT", history: ["-", 85] },
+          { name: "BS Electrical Engineering", merit: 77.5, testType: "NU", history: [77.5, 66, 68] },
+          { name: "BS Electrical Engineering", merit: 75, testType: "NTS", history: ["-", 75, 84] },
+          { name: "BS Electrical Engineering", merit: 75, testType: "SAT", history: ["-", 75] },
+          { name: "BS Civil Engineering", merit: 75.25, testType: "NU", history: [75.25, 54] },
+          { name: "BS Civil Engineering", merit: 65, testType: "NTS", history: ["-", 65] },
+          { name: "BS Civil Engineering", merit: 70, testType: "SAT", history: ["-", 70] },
+          { name: "BBA", merit: 63, testType: "NU", history: [63, 49.67] },
+          { name: "BBA", merit: 70, testType: "NTS", history: ["-", 70] },
+          { name: "BBA", merit: 70, testType: "SAT", history: ["-", 70] },
+          { name: "BS Accounting and Finance", merit: 63.75, testType: "NU", history: [63.75, 46.92] },
+          { name: "BS Accounting and Finance", merit: 70, testType: "NTS", history: ["-", 70] },
+          { name: "BS Accounting and Finance", merit: 70, testType: "SAT", history: ["-", 70] },
+          { name: "BS Business Analytics", merit: 62.25, testType: "NU", history: [62.25, 61.13] },
+          { name: "BS Business Analytics", merit: 75, testType: "NTS", history: ["-", 75] },
+          { name: "BS Business Analytics", merit: 70, testType: "SAT", history: ["-", 70] },
+          { name: "BS Financial Technologies", merit: 65.5, testType: "NU", history: [65.5, 62.57] },
+          { name: "BS Financial Technologies", merit: 75, testType: "NTS", history: ["-", 75] },
+          { name: "BS Financial Technologies", merit: 70, testType: "SAT", history: ["-", 70] }
         ]
       },
       {
         campus: "Karachi",
         programs: [
-          { name: "BS Computer Science", merit: 68, testType: "NU", history: [68, 68] },
-          { name: "BS Computer Science", merit: 85, testType: "NTS", history: [85, 80] },
-          { name: "BS Computer Science", merit: 75.3, testType: "SAT", history: [75.3] },
-          { name: "BS Software Engineering", merit: 66, testType: "NU", history: [66, 66] },
-          { name: "BS Software Engineering", merit: 80, testType: "NTS", history: [80, 78] },
-          { name: "BS Artificial Intelligence", merit: 65.25, testType: "NU", history: [65.25, 67] },
-          { name: "BS Artificial Intelligence", merit: 80, testType: "NTS", history: [80, 80] },
-          { name: "BS Data Science", merit: 65.75, testType: "NU", history: [65.75, 66] },
-          { name: "BS Data Science", merit: 80, testType: "NTS", history: [80, 78] },
-          { name: "BS Cyber Security", merit: 65, testType: "NU", history: [65, 66] },
-          { name: "BS Cyber Security", merit: 80, testType: "NTS", history: [80, 79] },
-          { name: "BS Cyber Security", merit: 85.01, testType: "SAT", history: [85.01] },
-          { name: "BS Electrical Engineering", merit: 63, testType: "NU", history: [63, 60] },
-          { name: "BS Electrical Engineering", merit: 70, testType: "NTS", history: [70, 70] }
+          { name: "BS Computer Science", merit: 67.25, testType: "NU", history: [67.25, 68, 68] },
+          { name: "BS Computer Science", merit: 85, testType: "NTS", history: ["-", 85, 80] },
+          { name: "BS Computer Science", merit: 75.3, testType: "SAT", history: ["-", 75.3] },
+          { name: "BS Software Engineering", merit: 66.75, testType: "NU", history: [66.75, 66, 66] },
+          { name: "BS Software Engineering", merit: 80, testType: "NTS", history: ["-", 80, 78] },
+          { name: "BS Artificial Intelligence", merit: 70.5, testType: "NU", history: [70.5, 65.25, 67] },
+          { name: "BS Artificial Intelligence", merit: 80, testType: "NTS", history: ["-", 80, 80] },
+          { name: "BS Data Science", merit: 67.25, testType: "NU", history: [67.25, 65.75, 66] },
+          { name: "BS Data Science", merit: 80, testType: "NTS", history: ["-", 80, 78] },
+          { name: "BS Cyber Security", merit: 67.25, testType: "NU", history: [67.25, 65, 66] },
+          { name: "BS Cyber Security", merit: 80, testType: "NTS", history: ["-", 80, 79] },
+          { name: "BS Cyber Security", merit: 85.01, testType: "SAT", history: ["-", 85.01] },
+          { name: "BS Electrical Engineering", merit: 70.5, testType: "NU", history: [70.5, 63, 60] },
+          { name: "BS Electrical Engineering", merit: 70, testType: "NTS", history: ["-", 70, 70] }
         ]
       },
       {
         campus: "Peshawar",
         programs: [
-          { name: "BS Computer Science", merit: 56.5, testType: "NU", history: [56.5, 58] },
-          { name: "BS Computer Science", merit: 80, testType: "NTS", history: [80, 72] },
-          { name: "BS Software Engineering", merit: 57.25, testType: "NU", history: [57.25, 59] },
-          { name: "BS Software Engineering", merit: 80, testType: "NTS", history: [80, 72] },
-          { name: "BS Artificial Intelligence", merit: 57.5, testType: "NU", history: [57.5, 62] },
-          { name: "BS Artificial Intelligence", merit: 80, testType: "NTS", history: [80, 80] },
-          { name: "BS Computer Engineering", merit: 64, testType: "NU", history: [64, 63] },
-          { name: "BS Computer Engineering", merit: 80, testType: "NTS", history: [80, 70] }
+          { name: "BS Computer Science", merit: 63.5, testType: "NU", history: [63.5, 56.5, 58] },
+          { name: "BS Computer Science", merit: 80, testType: "NTS", history: ["-", 80, 72] },
+          { name: "BS Software Engineering", merit: 63, testType: "NU", history: [63, 57.25, 59] },
+          { name: "BS Software Engineering", merit: 80, testType: "NTS", history: ["-", 80, 72] },
+          { name: "BS Artificial Intelligence", merit: 67, testType: "NU", history: [67, 57.5, 62] },
+          { name: "BS Artificial Intelligence", merit: 80, testType: "NTS", history: ["-", 80, 80] },
+          { name: "BS Computer Engineering", merit: 68, testType: "NU", history: [68, 64, 63] },
+          { name: "BS Computer Engineering", merit: 80, testType: "NTS", history: ["-", 80, 70] }
         ]
       },
       {
         campus: "CFD (Chiniot-Faisalabad)",
         programs: [
-          { name: "BS Computer Science", merit: 65, testType: "NU", history: [65, 67] },
-          { name: "BS Computer Science", merit: 83.07, testType: "SAT", history: [83.07] },
-          { name: "BS Computer Science", merit: 85, testType: "NTS", history: [85, 83] },
-          { name: "BS Software Engineering", merit: 65.87, testType: "NU", history: [65.87, 66] },
-          { name: "BS Software Engineering", merit: 79, testType: "NTS", history: [79, 82] },
-          { name: "BS Artificial Intelligence", merit: 71.9, testType: "NU", history: [71.9, 66] },
-          { name: "BS Artificial Intelligence", merit: 84.67, testType: "SAT", history: [84.67] },
-          { name: "BS Artificial Intelligence", merit: 85, testType: "NTS", history: [85, 82] },
-          { name: "BS Electrical Engineering", merit: 62, testType: "NU", history: [62, 60] },
-          { name: "BS Electrical Engineering", merit: 75, testType: "NTS", history: [75, 75] },
-          { name: "BS Computer Engineering", merit: 70.38, testType: "NU", history: [70.38] },
-          { name: "BS Civil Engineering", merit: 80, testType: "NTS", history: [80] },
-          { name: "BS Business Administration", merit: 60, testType: "NTS", history: [60, 70] },
-          { name: "BS Business Analytics", merit: 59.92, testType: "NU", history: [59.92] },
-          { name: "BS Business Analytics", merit: 70, testType: "NTS", history: [70, 70] },
-          { name: "BS Financial Technologies", merit: 57, testType: "NU", history: [57] },
-          { name: "BS Financial Technologies", merit: 70, testType: "NTS", history: [70, 70] }
+          { name: "BS Computer Science", merit: 69.5, testType: "NU", history: [69.5, 65, 67] },
+          { name: "BS Computer Science", merit: 83.07, testType: "SAT", history: ["-", 83.07] },
+          { name: "BS Computer Science", merit: 85, testType: "NTS", history: ["-", 85, 83] },
+          { name: "BS Software Engineering", merit: 68.5, testType: "NU", history: [68.5, 65.87, 66] },
+          { name: "BS Software Engineering", merit: 79, testType: "NTS", history: ["-", 79, 82] },
+          { name: "BS Artificial Intelligence", merit: 71.5, testType: "NU", history: [71.5, 71.9, 66] },
+          { name: "BS Artificial Intelligence", merit: 84.67, testType: "SAT", history: ["-", 84.67] },
+          { name: "BS Artificial Intelligence", merit: 85, testType: "NTS", history: ["-", 85, 82] },
+          { name: "BS Electrical Engineering", merit: 72.25, testType: "NU", history: [72.25, 62, 60] },
+          { name: "BS Electrical Engineering", merit: 75, testType: "NTS", history: ["-", 75, 75] },
+          { name: "BS Computer Engineering", merit: 70.38, testType: "NU", history: ["-", 70.38] },
+          { name: "BS Civil Engineering", merit: 80, testType: "NTS", history: ["-", 80] },
+          { name: "BS Business Administration", merit: 60, testType: "NTS", history: ["-", 60, 70] },
+          { name: "BS Business Analytics", merit: 60.25, testType: "NU", history: [60.25, 59.92] },
+          { name: "BS Business Analytics", merit: 70, testType: "NTS", history: ["-", 70, 70] },
+          { name: "BS Financial Technologies", merit: 62, testType: "NU", history: [62, 57] },
+          { name: "BS Financial Technologies", merit: 70, testType: "NTS", history: ["-", 70, 70] }
         ]
       },
       {
         campus: "Multan",
         programs: [
-          { name: "BS Computer Science", merit: 65.5, testType: "NU", history: [65.5] },
-          { name: "BS Computer Science", merit: 85, testType: "NTS", history: [85] },
-          { name: "BS Computer Science", merit: 82.81, testType: "SAT", history: [82.81] },
-          { name: "BS Software Engineering", merit: 64, testType: "NU", history: [64] },
-          { name: "BS Software Engineering", merit: 85, testType: "NTS", history: [85] },
-          { name: "BS Software Engineering", merit: 82.82, testType: "SAT", history: [82.82] },
-          { name: "BS Artificial Intelligence", merit: 63.5, testType: "NU", history: [63.5] },
-          { name: "BS Artificial Intelligence", merit: 85, testType: "NTS", history: [85] }
+          { name: "BS Computer Science", merit: 67.25, testType: "NU", history: [67.25, 65.5] },
+          { name: "BS Computer Science", merit: 85, testType: "NTS", history: ["-", 85] },
+          { name: "BS Computer Science", merit: 82.81, testType: "SAT", history: ["-", 82.81] },
+          { name: "BS Software Engineering", merit: 66.25, testType: "NU", history: [66.25, 64] },
+          { name: "BS Software Engineering", merit: 85, testType: "NTS", history: ["-", 85] },
+          { name: "BS Software Engineering", merit: 82.82, testType: "SAT", history: ["-", 82.82] },
+          { name: "BS Artificial Intelligence", merit: 66.75, testType: "NU", history: [66.75, 63.5] },
+          { name: "BS Artificial Intelligence", merit: 85, testType: "NTS", history: ["-", 85] }
         ]
       }
     ]
@@ -143,151 +143,151 @@ const meritData = [
   {
     id: "nust",
     name: "NUST",
-    year: 2025,
+    year: 2026,
     meritType: "rank",
     campuses: [
       {
         campus: "SEECS Islamabad",
         programs: [
-          { name: "BS Computer Science", merit: "#853", history: ["#853", "#282", "#447"] },
-          { name: "BS Artificial Intelligence", merit: "#642", history: ["#642", "#298", "#566"] },
-          { name: "BS Data Science", merit: "#909", history: ["#909", "#328", "#652"] },
-          { name: "BE Software Engineering", merit: "#846", history: ["#846", "#115", "#378"] },
-          { name: "BE Computer Engineering", merit: "#1226", history: ["#1226"] },
-          { name: "BE Electrical Engineering", merit: "#1821", history: ["#1821", "#691", "#2449"] }
+          { name: "BS Computer Science", merit: "#708", history: ["#708", "#853", "#282", "#447"] },
+          { name: "BS Artificial Intelligence", merit: "#429", history: ["#429", "#642", "#298", "#566"] },
+          { name: "BS Data Science", merit: "#843", history: ["#843", "#909", "#328", "#652"] },
+          { name: "BE Software Engineering", merit: "#829", history: ["#829", "#846", "#115", "#378"] },
+          { name: "BE Computer Engineering", merit: "#850", history: ["#850", "#1226"] },
+          { name: "BE Electrical Engineering", merit: "#1199", history: ["#1199", "#1821", "#691", "#2449"] }
         ]
       },
       {
         campus: "SMME Islamabad",
         programs: [
-          { name: "BE Mechanical Engineering", merit: "#2355", history: ["#2355"] },
-          { name: "BE Aerospace Engineering", merit: "#2526", history: ["#2526"] }
+          { name: "BE Mechanical Engineering", merit: "#1490", history: ["#1490", "#2355"] },
+          { name: "BE Aerospace Engineering", merit: "#1720", history: ["#1720", "#2526"] }
         ]
       },
       {
         campus: "CEME Rawalpindi",
         programs: [
-          { name: "BE Computer Engineering", merit: "#3260", history: ["#3260", "#1072", "#2746"] },
-          { name: "BE Electrical Engineering", merit: "#5179", history: ["#5179", "#2914", "#6139"] },
-          { name: "BE Mechanical Engineering", merit: "#5422", history: ["#5422", "#2980", "#6204"] },
-          { name: "BE Mechatronics Engineering", merit: "#4144", history: ["#4144", "#1929", "#4830"] }
+          { name: "BE Computer Engineering", merit: "#2172", history: ["#2172", "#3260", "#1072", "#2746"] },
+          { name: "BE Electrical Engineering", merit: "#3311", history: ["#3311", "#5179", "#2914", "#6139"] },
+          { name: "BE Mechanical Engineering", merit: "#3536", history: ["#3536", "#5422", "#2980", "#6204"] },
+          { name: "BE Mechatronics Engineering", merit: "#2978", history: ["#2978", "#4144", "#1929", "#4830"] }
         ]
       },
       {
         campus: "MCS Rawalpindi",
         programs: [
-          { name: "BE Electrical Engineering", merit: "#7488", history: ["#7488", "#3432", "#7703"] },
-          { name: "BE Software Engineering", merit: "#3409", history: ["#3409", "#819", "#1262"] },
-          { name: "BE Information Security", merit: "#3979", history: ["#3979", "#1351", "#2988"] }
+          { name: "BE Electrical Engineering", merit: "#6277", history: ["#6277", "#7488", "#3432", "#7703"] },
+          { name: "BE Software Engineering", merit: "#3716", history: ["#3716", "#3409", "#819", "#1262"] },
+          { name: "BE Information Security", merit: "#4182", history: ["#4182", "#3979", "#1351", "#2988"] }
         ]
       },
       {
         campus: "CAE Risalpur",
         programs: [
-          { name: "BE Aerospace Engineering", merit: "#2470", history: ["#2470"] },
-          { name: "BE Avionics Engineering", merit: "#2922", history: ["#2922"] }
+          { name: "BE Aerospace Engineering", merit: "#2470", history: ["-", "#2470"] },
+          { name: "BE Avionics Engineering", merit: "#2922", history: ["-", "#2922"] }
         ]
       },
       {
         campus: "MCE Risalpur",
         programs: [
-          { name: "BE Civil Engineering", merit: "#9604", history: ["#9604"] }
+          { name: "BE Civil Engineering", merit: "#9604", history: ["-", "#9604"] }
         ]
       },
       {
         campus: "PNEC Karachi",
         programs: [
-          { name: "BS Computer Science", merit: "#4419", history: ["#4419"] },
-          { name: "BE Electrical Engineering", merit: "#8008", history: ["#8008"] },
-          { name: "BE Mechanical Engineering", merit: "#6888", history: ["#6888"] },
-          { name: "BE Naval Architecture", merit: "#14420", history: ["#14420"] }
+          { name: "BS Computer Science", merit: "#4419", history: ["-", "#4419"] },
+          { name: "BE Electrical Engineering", merit: "#8008", history: ["-", "#8008"] },
+          { name: "BE Mechanical Engineering", merit: "#6888", history: ["-", "#6888"] },
+          { name: "BE Naval Architecture", merit: "#14420", history: ["-", "#14420"] }
         ]
       },
       {
         campus: "SCME Islamabad",
         programs: [
-          { name: "BE Chemical Engineering", merit: "#5377", history: ["#5377"] },
-          { name: "BE Metallurgy & Material Engineering", merit: "#7501", history: ["#7501"] }
+          { name: "BE Chemical Engineering", merit: "#4157", history: ["#4157", "#5377"] },
+          { name: "BE Metallurgy & Material Engineering", merit: "#6148", history: ["#6148", "#7501"] }
         ]
       },
       {
         campus: "NICE Islamabad",
         programs: [
-          { name: "BE Civil Engineering", merit: "#5407", history: ["#5407"] }
+          { name: "BE Civil Engineering", merit: "#5407", history: ["-", "#5407"] }
         ]
       },
       {
         campus: "IGIS Islamabad",
         programs: [
-          { name: "BE Geoinformatics", merit: "#6699", history: ["#6699"] }
+          { name: "BE Geoinformatics", merit: "#4579", history: ["#4579", "#6699"] }
         ]
       },
       {
         campus: "IESE Islamabad",
         programs: [
-          { name: "BE Environmental Engineering", merit: "#6915", history: ["#6915"] },
-          { name: "BS Environmental Sciences", merit: "#789", history: ["#789"] }
+          { name: "BE Environmental Engineering", merit: "#6013", history: ["#6013", "#6915"] },
+          { name: "BS Environmental Sciences", merit: "#880", history: ["#880", "#789"] }
         ]
       },
       {
         campus: "SNS Islamabad",
         programs: [
-          { name: "BS Mathematics", merit: "#2294", history: ["#2294"] },
-          { name: "BS Physics", merit: "#1987", history: ["#1987"] },
-          { name: "BS Chemistry", merit: "#2098", history: ["#2098"] }
+          { name: "BS Mathematics", merit: "#2294", history: ["-", "#2294"] },
+          { name: "BS Physics", merit: "#1987", history: ["-", "#1987"] },
+          { name: "BS Chemistry", merit: "#2098", history: ["-", "#2098"] }
         ]
       },
       {
         campus: "SINES Islamabad",
         programs: [
-          { name: "BS Bioinformatics", merit: "#383", history: ["#383"] }
+          { name: "BS Bioinformatics", merit: "#383", history: ["-", "#383"] }
         ]
       },
       {
         campus: "ASAB Islamabad",
         programs: [
-          { name: "BS Food Science & Technology", merit: "#866", history: ["#866"] },
-          { name: "BS Biotechnology", merit: "#253", history: ["#253"] },
-          { name: "BS Agriculture", merit: "#1646", history: ["#1646"] }
+          { name: "BS Food Science & Technology", merit: "#866", history: ["-", "#866"] },
+          { name: "BS Biotechnology", merit: "#253", history: ["-", "#253"] },
+          { name: "BS Agriculture", merit: "#1646", history: ["-", "#1646"] }
         ]
       },
       {
         campus: "SADA Islamabad",
         programs: [
-          { name: "BS Architecture", merit: "#126", history: ["#126"] },
-          { name: "BS Industrial Design", merit: "#231", history: ["#231"] }
+          { name: "BS Architecture", merit: "#126", history: ["-", "#126"] },
+          { name: "BS Industrial Design", merit: "#231", history: ["-", "#231"] }
         ]
       },
       {
         campus: "NBS Islamabad",
         programs: [
-          { name: "BBA", merit: "#773", history: ["#773"] },
-          { name: "BS Accounting & Finance", merit: "#759", history: ["#759"] },
-          { name: "BS Tourism & Hospitality", merit: "#2809", history: ["#2809"] }
+          { name: "BBA", merit: "#773", history: ["-", "#773"] },
+          { name: "BS Accounting & Finance", merit: "#759", history: ["-", "#759"] },
+          { name: "BS Tourism & Hospitality", merit: "#2809", history: ["-", "#2809"] }
         ]
       },
       {
         campus: "S3H Islamabad",
         programs: [
-          { name: "BS Economics", merit: "#1248", history: ["#1248"] },
-          { name: "BS Mass Communication", merit: "#2692", history: ["#2692"] },
-          { name: "BS Public Administration", merit: "#2531", history: ["#2531"] },
-          { name: "BS Psychology", merit: "#2267", history: ["#2267"] },
-          { name: "BS Liberal Arts & Humanities", merit: "#3348", history: ["#3348"] }
+          { name: "BS Economics", merit: "#1248", history: ["-", "#1248"] },
+          { name: "BS Mass Communication", merit: "#2692", history: ["-", "#2692"] },
+          { name: "BS Public Administration", merit: "#2531", history: ["-", "#2531"] },
+          { name: "BS Psychology", merit: "#2267", history: ["-", "#2267"] },
+          { name: "BS Liberal Arts & Humanities", merit: "#3348", history: ["-", "#3348"] }
         ]
       },
       {
         campus: "NLS Islamabad",
         programs: [
-          { name: "LLB", merit: "#264", history: ["#264"] }
+          { name: "LLB", merit: "#264", history: ["-", "#264"] }
         ]
       },
       {
         campus: "NBC Quetta",
         programs: [
-          { name: "BS Computer Science", merit: "#14263", history: ["#14263", "#1002", "#5360"] },
-          { name: "BS Artificial Intelligence", merit: "#14410", history: ["#14410", "#1214", "#12369"] },
-          { name: "BE Civil Engineering", merit: "#15826", history: ["#15826", "#7440", "#14714"] }
+          { name: "BS Computer Science", merit: "#8419", history: ["#8419", "#14263", "#1002", "#5360"] },
+          { name: "BS Artificial Intelligence", merit: "#8444", history: ["#8444", "#14410", "#1214", "#12369"] },
+          { name: "BE Civil Engineering", merit: "#18691", history: ["#18691", "#15826", "#7440", "#14714"] }
         ]
       }
     ]
@@ -320,67 +320,67 @@ const meritData = [
   {
     id: "comsats",
     name: "COMSATS University",
-    year: 2025,
+    year: 2026,
     campuses: [
       {
         campus: "Islamabad",
         programs: [
-          { name: "BS Computer Science", merit: 88.89, history: [88.89, 88.28] },
-          { name: "BS Artificial Intelligence", merit: 88.53, history: [88.53, 87.28] },
-          { name: "BS Software Engineering", merit: 86.69, history: [86.69, 86.32] },
-          { name: "BS Data Science", merit: 87.11, history: [87.11, 86.16] },
-          { name: "BS Cyber Security", merit: 87.51, history: [87.51, 86.04] },
-          { name: "BS Computer Engineering", merit: 82.14, history: [82.14] },
-          { name: "BS Electrical Engineering", merit: 70.68, history: [70.68] }
+          { name: "BS Computer Science", merit: 85.68, history: [85.68, 88.89, 88.28] },
+          { name: "BS Artificial Intelligence", merit: 85.63, history: [85.63, 88.53, 87.28] },
+          { name: "BS Software Engineering", merit: 84.74, history: [84.74, 86.69, 86.32] },
+          { name: "BS Data Science", merit: 84.63, history: [84.63, 87.11, 86.16] },
+          { name: "BS Cyber Security", merit: 85.04, history: [85.04, 87.51, 86.04] },
+          { name: "BS Computer Engineering", merit: 80.51, history: [80.51, 82.14] },
+          { name: "BS Electrical Engineering", merit: 72.63, history: [72.63, 70.68] }
         ]
       },
       {
         campus: "Lahore",
         programs: [
-          { name: "BS Computer Science", merit: 88.18, history: [88.18, 88.21] },
-          { name: "BS Software Engineering", merit: 86.39, history: [86.39, 86.60] },
-          { name: "BS Artificial Intelligence", merit: 84.52, history: [84.52] },
-          { name: "BS Computer Engineering", merit: 84.05, history: [84.05, 83.84] },
-          { name: "BS Electrical Engineering", merit: 74.93, history: [74.93] },
-          { name: "BS Business Data Analytics", merit: 75.64, history: [75.64] }
+          { name: "BS Computer Science", merit: 86.57, history: [86.57, 88.18, 88.21] },
+          { name: "BS Software Engineering", merit: 83.57, history: [83.57, 86.39, 86.6] },
+          { name: "BS Artificial Intelligence", merit: 84.52, history: ["-", 84.52] },
+          { name: "BS Computer Engineering", merit: 81.14, history: [81.14, 84.05, 83.84] },
+          { name: "BS Electrical Engineering", merit: 70, history: [70, 74.93] },
+          { name: "BS Business Data Analytics", merit: 73.48, history: [73.48, 75.64] }
         ]
       },
       {
         campus: "Abbottabad",
         programs: [
-          { name: "BS Computer Science", merit: 81.2, history: [81.2, 80.5] },
-          { name: "BS Software Engineering", merit: 80.01, history: [80.01, 79.5] }
+          { name: "BS Computer Science", merit: 81.2, history: ["-", 81.2, 80.5] },
+          { name: "BS Software Engineering", merit: 80.01, history: ["-", 80.01, 79.5] }
         ]
       },
       {
         campus: "Wah",
         programs: [
-          { name: "BS Computer Science", merit: 80, history: [80] },
-          { name: "BS Software Engineering", merit: 80, history: [80] },
-          { name: "BS Artificial Intelligence", merit: 80, history: [80] }
+          { name: "BS Computer Science", merit: 80, history: ["-", 80] },
+          { name: "BS Software Engineering", merit: 80, history: ["-", 80] },
+          { name: "BS Artificial Intelligence", merit: 80, history: ["-", 80] }
         ]
       },
       {
         campus: "Attock",
         programs: [
-          { name: "BS Computer Science", merit: 80, history: [80] },
-          { name: "BS Software Engineering", merit: 79, history: [79] },
-          { name: "BS Artificial Intelligence", merit: 79, history: [79] }
+          { name: "BS Computer Science", merit: 80, history: ["-", 80] },
+          { name: "BS Software Engineering", merit: 79, history: ["-", 79] },
+          { name: "BS Artificial Intelligence", merit: 79, history: ["-", 79] }
         ]
       },
       {
         campus: "Sahiwal",
         programs: [
-          { name: "BS Computer Science", merit: 80, history: [80] },
-          { name: "BS Software Engineering", merit: 79, history: [79] },
-          { name: "BS Artificial Intelligence", merit: 80, history: [80] }
+          { name: "BS Computer Science", merit: 80, history: ["-", 80] },
+          { name: "BS Software Engineering", merit: 79, history: ["-", 79] },
+          { name: "BS Artificial Intelligence", merit: 80, history: ["-", 80] }
         ]
       },
       {
         campus: "Vehari",
         programs: [
-          { name: "BS Computer Science", merit: 80, history: [80] },
-          { name: "BS Software Engineering", merit: 78, history: [78] }
+          { name: "BS Computer Science", merit: 80, history: ["-", 80] },
+          { name: "BS Software Engineering", merit: 78, history: ["-", 78] }
         ]
       }
     ]
@@ -403,39 +403,39 @@ const meritData = [
   {
     id: "pu",
     name: "Punjab University",
-    year: 2025,
+    year: 2026,
     campuses: [
       {
         campus: "Quaid-e-Azam (New) Campus — Lahore",
         programs: [
-          { name: "BS Electrical Engineering", merit: '-', history: ['-', 78.30] },
-          { name: "BS Chemical Engineering", merit: '-', history: ['-', 79.10] },
-          { name: "BS Metallurgy", merit: '-', history: ['-', 67.50] },
-          { name: "BBA", merit: '-', history: ['-', 82.91] },
-          { name: "BS Banking & Finance", merit: '-', history: ['-', 73.77] },
-          { name: "BS Commerce", merit: '-', history: ['-', 63.44] },
-          { name: "BS Accounting & Finance", merit: '-', history: ['-', 80.95] },
-          { name: "Doctor of Pharmacy", merit: '-', history: ['-', 92.36] },
-          { name: "BS Psychology", merit: '-', history: ['-', 83.71] },
-          { name: "BS Applied Psychology", merit: '-', history: ['-', 78.14] }
+          { name: "BS Electrical Engineering", merit: '-', history: ["-", "-", 78.3] },
+          { name: "BS Chemical Engineering", merit: '-', history: ["-", "-", 79.1] },
+          { name: "BS Metallurgy", merit: '-', history: ["-", "-", 67.5] },
+          { name: "BBA", merit: '-', history: ["-", "-", 82.91] },
+          { name: "BS Banking & Finance", merit: '-', history: ["-", "-", 73.77] },
+          { name: "BS Commerce", merit: '-', history: ["-", "-", 63.44] },
+          { name: "BS Accounting & Finance", merit: '-', history: ["-", "-", 80.95] },
+          { name: "Doctor of Pharmacy", merit: '-', history: ["-", "-", 92.36] },
+          { name: "BS Psychology", merit: '-', history: ["-", "-", 83.71] },
+          { name: "BS Applied Psychology", merit: '-', history: ["-", "-", 78.14] }
         ]
       },
       {
         campus: "Gujranwala Campus",
         programs: [
-          { name: "BS Commerce", merit: 67.04, history: [67.04, 40] },
-          { name: "BS Accounting & Finance", merit: 85.50, history: [85.50, 64.86] },
-          { name: "BBA (Hons)", merit: 72.30, history: [72.30, 65.04] },
-          { name: "BS English", merit: 77.29, history: [77.29, 75.13] }
+          { name: "BS Commerce", merit: 34.36, history: [34.36, 67.04, 40] },
+          { name: "BS Accounting & Finance", merit: 67.26, history: [67.26, 85.5, 64.86] },
+          { name: "BBA (Hons)", merit: 38.25, history: [38.25, 72.3, 65.04] },
+          { name: "BS English", merit: 60.56, history: [60.56, 77.29, 75.13] }
         ]
       },
       {
         campus: "Jhelum Campus",
         programs: [
-          { name: "BBA", merit: '-', history: ['-', 48.42] },
-          { name: "BS Commerce", merit: '-', history: ['-', 29.19] },
-          { name: "BS Mathematics", merit: '-', history: ['-', 49.10] },
-          { name: "BS English", merit: '-', history: ['-', 45.96] }
+          { name: "BBA", merit: '-', history: ["-", "-", 48.42] },
+          { name: "BS Commerce", merit: '-', history: ["-", "-", 29.19] },
+          { name: "BS Mathematics", merit: '-', history: ["-", "-", 49.1] },
+          { name: "BS English", merit: '-', history: ["-", "-", 45.96] }
         ]
       }
     ]
@@ -443,32 +443,32 @@ const meritData = [
   {
     id: "pucit",
     name: "Punjab University College of IT",
-    year: 2025,
+    year: 2026,
     campuses: [
       {
         campus: "Allama Iqbal (Old) Campus",
         programs: [
-          { name: "BS Computer Science", merit: 87.26, history: [87.26, 90.17] },
-          { name: "BS Software Engineering", merit: 83.28, history: [83.28, 89.62] },
-          { name: "BS Information Technology", merit: 83.33, history: [83.33, 88.48] },
-          { name: "BS Data Science", merit: 82.38, history: [82.38, 88.79] },
-          { name: "BS Artificial Intelligence", merit: 86.38, history: [86.38, 89.10] }
+          { name: "BS Computer Science", merit: 87.26, history: ["-", 87.26, 90.17] },
+          { name: "BS Software Engineering", merit: 83.28, history: ["-", 83.28, 89.62] },
+          { name: "BS Information Technology", merit: 83.33, history: ["-", 83.33, 88.48] },
+          { name: "BS Data Science", merit: 82.38, history: ["-", 82.38, 88.79] },
+          { name: "BS Artificial Intelligence", merit: 86.38, history: ["-", 86.38, 89.1] }
         ]
       },
       {
         campus: "Quaid-e-Azam (New) Campus",
         programs: [
-          { name: "BS Computer Science", merit: 86.49, history: [86.49, 90.68] },
-          { name: "BS Software Engineering", merit: 86.34, history: [86.34, 89.89] },
-          { name: "BS Information Technology", merit: 85.90, history: [85.90, 88.56] },
-          { name: "BS Data Science", merit: 86.83, history: [86.83, 88.90] }
+          { name: "BS Computer Science", merit: 86.49, history: ["-", 86.49, 90.68] },
+          { name: "BS Software Engineering", merit: 86.34, history: ["-", 86.34, 89.89] },
+          { name: "BS Information Technology", merit: 85.9, history: ["-", 85.9, 88.56] },
+          { name: "BS Data Science", merit: 86.83, history: ["-", 86.83, 88.9] }
         ]
       },
       {
         campus: "Gujranwala Campus",
         programs: [
-          { name: "BS Computer Science", merit: 85.56, history: [85.56, 87] },
-          { name: "BS Information Technology", merit: 83.93, history: [83.93, 85] }
+          { name: "BS Computer Science", merit: 85.26, history: [85.26, 85.56, 87] },
+          { name: "BS Information Technology", merit: 72.83, history: [72.83, 83.93, 85] }
         ]
       }
     ]
@@ -546,31 +546,31 @@ const meritData = [
   {
     id: "air",
     name: "Air University",
-    year: 2025,
+    year: 2026,
     campuses: [
       {
         campus: "Islamabad (E-9)",
         programs: [
-          { name: "BS Computer Science", merit: 84.73, shift: "Morning", history: [84.73, 81.63, 76.5] },
-          { name: "BS Computer Science", merit: 77.28, shift: "Evening", history: [77.28, 70.03, 64] },
-          { name: "BS Cyber Security", merit: 84.6, shift: "Morning", history: [84.6, 79.43, 72] },
-          { name: "BS Cyber Security", merit: 78.39, shift: "Evening", history: [78.39, 70.61, 64] },
-          { name: "BS Artificial Intelligence", merit: 84.09, history: [84.09, 79.22, 72] },
-          { name: "BS Software Engineering", merit: 83.04, history: [83.04, 78.99, 72] },
-          { name: "BS Data Science", merit: 83.39, history: [83.39, 78.79, 72] },
-          { name: "BS Information Technology", merit: 81.4, history: [81.4, 77.03, 68] },
-          { name: "BS Cyber Forensic & Security", merit: 81.1, history: [81.1, 78, 70] },
-          { name: "BS Gaming & Multimedia", merit: 79.5, history: [79.5, 65.06, 60] },
-          { name: "BS Embedded Systems", merit: 78.5, history: [78.5, 75, 70] },
-          { name: "BS Bio Informatics", merit: 77.8, history: [77.8, 74, 68] },
-          { name: "BS Cyber Psychology", merit: 77.7, history: [77.7, 74, 68] },
-          { name: "BE Biomedical Engineering", merit: 75.15, history: [75.15, 73.63, 71.7] },
-          { name: "BE Computer Engineering", merit: 71.17, history: [71.17, 59.39, 54] },
-          { name: "BE Mechatronics Engineering", merit: 70.9, history: [70.9, 57.01, 52] },
-          { name: "BE Mechanical Engineering", merit: 70.8, history: [70.8, 57.89, 45] },
-          { name: "BE Electrical (Electronics)", merit: 69.12, history: [69.12, 52.45, 45] },
-          { name: "BE Electrical (Power)", merit: 67.8, history: [67.8, 50, 45] },
-          { name: "BE Electrical (Telecom)", merit: 66.07, history: [66.07, 47, 45] }
+          { name: "BS Computer Science", merit: 79.65, shift: "Morning", history: [79.65, 84.73, 81.63, 76.5] },
+          { name: "BS Computer Science", merit: 76.75, shift: "Evening", history: [76.75, 77.28, 70.03, 64] },
+          { name: "BS Cyber Security", merit: 82.18, shift: "Morning", history: [82.18, 84.6, 79.43, 72] },
+          { name: "BS Cyber Security", merit: 79, shift: "Evening", history: [79, 78.39, 70.61, 64] },
+          { name: "BS Artificial Intelligence", merit: 79.65, history: [79.65, 84.09, 79.22, 72] },
+          { name: "BS Software Engineering", merit: 79.16, history: [79.16, 83.04, 78.99, 72] },
+          { name: "BS Data Science", merit: 79.27, history: [79.27, 83.39, 78.79, 72] },
+          { name: "BS Information Technology", merit: 72.77, history: [72.77, 81.4, 77.03, 68] },
+          { name: "BS Cyber Forensic & Security", merit: 78.13, history: [78.13, 81.1, 78, 70] },
+          { name: "BS Gaming & Multimedia", merit: 66.21, history: [66.21, 79.5, 65.06, 60] },
+          { name: "BS Embedded Systems", merit: 73.75, history: [73.75, 78.5, 75, 70] },
+          { name: "BS Bio Informatics", merit: 60.06, history: [60.06, 77.8, 74, 68] },
+          { name: "BS Cyber Psychology", merit: 50.28, history: [50.28, 77.7, 74, 68] },
+          { name: "BE Biomedical Engineering", merit: 70.75, history: [70.75, 75.15, 73.63, 71.7] },
+          { name: "BE Computer Engineering", merit: 70.83, history: [70.83, 71.17, 59.39, 54] },
+          { name: "BE Mechatronics Engineering", merit: 71.81, history: [71.81, 70.9, 57.01, 52] },
+          { name: "BE Mechanical Engineering", merit: 70.43, history: [70.43, 70.8, 57.89, 45] },
+          { name: "BE Electrical (Electronics)", merit: 69.1, history: [69.1, 69.12, 52.45, 45] },
+          { name: "BE Electrical (Power)", merit: 68.11, history: [68.11, 67.8, 50, 45] },
+          { name: "BE Electrical (Telecom)", merit: 68.19, history: [68.19, 66.07, 47, 45] }
         ]
       }
     ]
@@ -578,80 +578,80 @@ const meritData = [
   {
     id: "uet",
     name: "UET (University of Engineering & Technology)",
-    year: 2025,
+    year: 2026,
     campuses: [
       {
         campus: "Lahore (Main Campus)",
         programs: [
-          { name: "BS Computer Science", merit: 81.13, history: [81.13, 81.83] },
-          { name: "BS Data Science", merit: 79.52, history: [79.52, 54.37] },
-          { name: "BS Artificial Intelligence", merit: 78.0, history: [78.0, 71.29] },
-          { name: "BS Cyber Security", merit: 77.0, history: [77.0] },
-          { name: "BS Computer Engineering", merit: 76.25, history: [76.25] },
-          { name: "Architecture", merit: 76.01, history: [76.01] },
-          { name: "BS Architectural Engineering", merit: 74.32, history: [74.32] },
-          { name: "BS Mechanical Engineering", merit: 74.04, history: [74.04] },
-          { name: "BS Electrical Engineering", merit: 73.27, history: [73.27] },
-          { name: "BS Civil Engineering", merit: 73.21, history: [73.21] },
-          { name: "BS Mechatronics & Control Engineering", merit: 73.06, history: [73.06] },
-          { name: "BS Chemical Engineering", merit: 70.77, history: [70.77] },
-          { name: "BS Automotive Engineering", merit: 70.29, history: [70.29] },
-          { name: "BS Petroleum & Gas Engineering", merit: 69.83, history: [69.83] },
-          { name: "BS City & Regional Planning", merit: 66.48, history: [66.48] },
-          { name: "BS Industrial & Manufacturing Engineering", merit: 65.27, history: [65.27] },
-          { name: "BS Metallurgical & Materials Engineering", merit: 63.32, history: [63.32] },
-          { name: "BS Environmental Engineering", merit: 62.77, history: [62.77] },
-          { name: "BS Product & Industrial Design", merit: 62.18, history: [62.18] },
-          { name: "BS Geological Engineering", merit: 50.81, history: [50.81] }
+          { name: "BS Computer Science", merit: 85.37, history: [85.37, 81.13, 81.83] },
+          { name: "BS Data Science", merit: 84.02, history: [84.02, 79.52, 54.37] },
+          { name: "BS Artificial Intelligence", merit: 82.41, history: [82.41, 78, 71.29] },
+          { name: "BS Cyber Security", merit: 85.6, history: [85.6, 77] },
+          { name: "BS Computer Engineering", merit: 82.11, history: [82.11, 76.25] },
+          { name: "Architecture", merit: 79.35, history: [79.35, 76.01] },
+          { name: "BS Architectural Engineering", merit: 80.05, history: [80.05, 74.32] },
+          { name: "BS Mechanical Engineering", merit: 82.28, history: [82.28, 74.04] },
+          { name: "BS Electrical Engineering", merit: 83.32, history: [83.32, 73.27] },
+          { name: "BS Civil Engineering", merit: 80.96, history: [80.96, 73.21] },
+          { name: "BS Mechatronics & Control Engineering", merit: 82.64, history: [82.64, 73.06] },
+          { name: "BS Chemical Engineering", merit: 80.01, history: [80.01, 70.77] },
+          { name: "BS Automotive Engineering", merit: 78.94, history: [78.94, 70.29] },
+          { name: "BS Petroleum & Gas Engineering", merit: 79.07, history: [79.07, 69.83] },
+          { name: "BS City & Regional Planning", merit: 76.17, history: [76.17, 66.48] },
+          { name: "BS Industrial & Manufacturing Engineering", merit: 77.61, history: [77.61, 65.27] },
+          { name: "BS Metallurgical & Materials Engineering", merit: 75.84, history: [75.84, 63.32] },
+          { name: "BS Environmental Engineering", merit: 77.02, history: [77.02, 62.77] },
+          { name: "BS Product & Industrial Design", merit: 71.53, history: [71.53, 62.18] },
+          { name: "BS Geological Engineering", merit: 70.17, history: [70.17, 50.81] }
         ]
       },
       {
         campus: "Taxila Campus",
         programs: [
-          { name: "BS Software Engineering", merit: 79.44, history: [79.44, 79.43] },
-          { name: "BS Computer Science", merit: 77.98, history: [77.98, 77.97] },
-          { name: "BS Computer Engineering", merit: 75.07, history: [75.07, 75.05] },
-          { name: "BS Mechatronics Engineering", merit: 69.79, history: [69.79] },
-          { name: "BS Mechanical Engineering", merit: 67.76, history: [67.76] },
-          { name: "BS Civil Engineering", merit: 65.52, history: [65.52] },
-          { name: "BS Electrical Engineering", merit: 63.07, history: [63.07] },
-          { name: "BS Electronics Engineering", merit: 62.33, history: [62.33] },
-          { name: "BS Telecommunication Engineering", merit: 59.55, history: [59.55] },
-          { name: "BS Industrial Engineering", merit: 55.57, history: [55.57] },
-          { name: "BS Environmental Engineering", merit: 53.07, history: [53.07] }
+          { name: "BS Software Engineering", merit: 79.44, history: ["-", 79.44, 79.43] },
+          { name: "BS Computer Science", merit: 77.98, history: ["-", 77.98, 77.97] },
+          { name: "BS Computer Engineering", merit: 75.07, history: ["-", 75.07, 75.05] },
+          { name: "BS Mechatronics Engineering", merit: 69.79, history: ["-", 69.79] },
+          { name: "BS Mechanical Engineering", merit: 67.76, history: ["-", 67.76] },
+          { name: "BS Civil Engineering", merit: 65.52, history: ["-", 65.52] },
+          { name: "BS Electrical Engineering", merit: 63.07, history: ["-", 63.07] },
+          { name: "BS Electronics Engineering", merit: 62.33, history: ["-", 62.33] },
+          { name: "BS Telecommunication Engineering", merit: 59.55, history: ["-", 59.55] },
+          { name: "BS Industrial Engineering", merit: 55.57, history: ["-", 55.57] },
+          { name: "BS Environmental Engineering", merit: 53.07, history: ["-", 53.07] }
         ]
       },
       {
         campus: "KSK Campus",
         programs: [
-          { name: "Biomedical Engineering", merit: 78.93, category: "A1-M", history: [78.93] },
-          { name: "Biomedical Engineering", merit: 73.17, category: "A2-M", history: [73.17] },
-          { name: "Energy Systems & Management", merit: 70.41, history: [70.41] },
-          { name: "Electrical Engineering", merit: 68.70, history: [68.70] },
-          { name: "Chemical Engineering", merit: 67.73, history: [67.73] },
-          { name: "Chemical Engineering", merit: 65.21, category: "A2", history: [65.21] },
-          { name: "Biomedical Engineering", merit: 65.45, history: [65.45] },
-          { name: "BBA", merit: 60.41, history: [60.41] },
-          { name: "Chemistry", merit: 55.72, history: [55.72] },
-          { name: "Electrical Engineering", merit: 50.57, category: "Self-Finance", history: [50.57] }
+          { name: "Biomedical Engineering", merit: 78.93, category: "A1-M", history: ["-", 78.93] },
+          { name: "Biomedical Engineering", merit: 73.17, category: "A2-M", history: ["-", 73.17] },
+          { name: "Energy Systems & Management", merit: 70.41, history: ["-", 70.41] },
+          { name: "Electrical Engineering", merit: 68.7, history: ["-", 68.7] },
+          { name: "Chemical Engineering", merit: 67.73, history: ["-", 67.73] },
+          { name: "Chemical Engineering", merit: 65.21, category: "A2", history: ["-", 65.21] },
+          { name: "Biomedical Engineering", merit: 65.45, history: ["-", 65.45] },
+          { name: "BBA", merit: 60.41, history: ["-", 60.41] },
+          { name: "Chemistry", merit: 55.72, history: ["-", 55.72] },
+          { name: "Electrical Engineering", merit: 50.57, category: "Self-Finance", history: ["-", 50.57] }
         ]
       },
       {
         campus: "Faisalabad Campus",
         programs: [
-          { name: "BS Computer Science", merit: 76.31, category: "Open Merit", history: [76.31] }
+          { name: "BS Computer Science", merit: 76.31, category: "Open Merit", history: ["-", 76.31] }
         ]
       },
       {
         campus: "Narowal Campus",
         programs: [
-          { name: "BS Computer Science", merit: 72.30, category: "Open Merit", history: [72.3] }
+          { name: "BS Computer Science", merit: 72.3, category: "Open Merit", history: ["-", 72.3] }
         ]
       },
       {
         campus: "RCET Gujranwala",
         programs: [
-          { name: "BS Computer Science", merit: 72.04, category: "Open Merit", history: [72.04] }
+          { name: "BS Computer Science", merit: 72.04, category: "Open Merit", history: ["-", 72.04] }
         ]
       }
     ]
@@ -659,19 +659,19 @@ const meritData = [
   {
     id: "itu",
     name: "Information Technology University",
-    year: 2025,
+    year: 2026,
     campuses: [
       {
         campus: "Lahore",
         programs: [
-          { name: "BS Software Engineering", merit: 83.05, history: [83.05] },
-          { name: "BS Computer Science", merit: 81.27, history: [81.27] },
-          { name: "BS Artificial Intelligence", merit: 80.81, history: [80.81] },
-          { name: "BS Computer Engineering", merit: 77, history: [77] },
-          { name: "BS Financial Technology", merit: 62.09, history: [62.09] },
-          { name: "BS Management & Technology", merit: 61.27, history: [61.27] },
-          { name: "BS Electrical Engineering", merit: 60.12, history: [60.12] },
-          { name: "BS Economics with Data Science", merit: 53.34, history: [53.34] }
+          { name: "BS Software Engineering", merit: 79.02, history: [79.02, 83.05] },
+          { name: "BS Computer Science", merit: 79.5, history: [79.5, 81.27] },
+          { name: "BS Artificial Intelligence", merit: 81.32, history: [81.32, 80.81] },
+          { name: "BS Computer Engineering", merit: 74.09, history: [74.09, 77] },
+          { name: "BS Financial Technology", merit: 55.33, history: [55.33, 62.09] },
+          { name: "BS Management & Technology", merit: 55.33, history: [55.33, 61.27] },
+          { name: "BS Electrical Engineering", merit: 60.02, history: [60.02, 60.12] },
+          { name: "BS Economics with Data Science", merit: 60.09, history: [60.09, 53.34] }
         ]
       }
     ]

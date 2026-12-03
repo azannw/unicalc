@@ -125,13 +125,13 @@ section('Reverse Calculation Formula');
     assert(r.type === 'percentage', 'FAST should be percentage-based');
     assert(Math.abs(r.partialAggregate - 44.27) < 0.1, `FAST partial aggregate should be ~44.27, got ${r.partialAggregate.toFixed(2)}`);
 
-    // Find FAST ISB BS CS (NU) — merit 73, history [73, 75]
-    // regression: reversed [75, 73] → slope=-2, predicted=71
-    // dampened (2 pts, 50%): 73 + 0.5*(71-73) = 72
+    // Find FAST ISB BS CS (NU) — merit 74.5, history [74.5, 73, 75]
+    // regression: reversed [75, 73, 74.5] → slope=-0.25, predicted=73.67
+    // dampened (3 pts, 75%): 74.5 + 0.75*(73.67-74.5) = 73.88
     const isbCS_NU = r.results.find(p => p.campus === 'Islamabad' && p.program === 'BS Computer Science' && p.testType === 'NU');
     assert(isbCS_NU !== null, 'Should find FAST ISB BS CS (NU)');
     if (isbCS_NU) {
-        const expectedPredicted = 72; // regression 71, dampened toward latest (73)
+        const expectedPredicted = 73.88; // regression 73.67, dampened toward latest (74.5)
         assert(Math.abs(isbCS_NU.predictedMerit - expectedPredicted) < 0.5, `Predicted merit should be ~72, got ${isbCS_NU.predictedMerit.toFixed(2)}`);
         const expectedTestPerc = (expectedPredicted - r.partialAggregate) / 0.50;
         assert(Math.abs(isbCS_NU.requiredTestPerc - expectedTestPerc) < 0.5, `Required test % should be ~${expectedTestPerc.toFixed(1)}, got ${isbCS_NU.requiredTestPerc.toFixed(1)}`);
